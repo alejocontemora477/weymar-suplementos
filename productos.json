@@ -145,6 +145,28 @@
          "stock" : 2
       },
       {
+         "brand" : "Ena Sport",
+         "cat" : "salud",
+         "desc" : "Citrato de magnesio de máxima absorción: 140mg de magnesio elemental por ingesta. Ayuda a disminuir el cansancio y la fatiga y acompaña la función muscular y el metabolismo energético. 60 cápsulas, 30 ingestas. Libre de gluten.",
+         "gallery" : [  ],
+         "id" : "magnesio-citrato-ena",
+         "image" : "img/magnesio-citrato-ena-google.webp",
+         "name" : "Citrato de Magnesio - 60 Cápsulas",
+         "price" : 14500,
+         "stock" : 1
+      },
+      {
+         "brand" : "Ena Sport",
+         "cat" : "salud",
+         "desc" : "Bisglicinato de magnesio para el sistema nervioso y el descanso: 200mg de magnesio elemental por ingesta, más el aporte de glicina que favorece la relajación y el sueño. 60 cápsulas, 30 ingestas. Libre de gluten.",
+         "gallery" : [  ],
+         "id" : "magnesio-bisglicinato-ena",
+         "image" : "img/magnesio-bisglicinato-ena-google.webp",
+         "name" : "Bisglicinato de Magnesio - 60 Cápsulas",
+         "price" : 18500,
+         "stock" : 1
+      },
+      {
          "brand" : "Labs Nutrition",
          "cat" : "salud",
          "desc" : "Extracto orgánico de raíz de Ashwagandha concentrado 5:1 con vitamina B6. Adaptógeno que ayuda a reducir el estrés, la ansiedad y el insomnio. 2 cápsulas por día, 60 cápsulas (30 días).",
@@ -214,6 +236,17 @@
          "stock" : 1
       },
       {
+         "brand" : "Ena Sport",
+         "cat" : "salud",
+         "desc" : "Vitamina D3 (4000 UI) + Vitamina K2 MK-7 (100 mcg) por cápsula, para la salud ósea y el sistema inmune. 60 cápsulas, 1 por día: rinde 2 meses. Libre de gluten.",
+         "gallery" : [  ],
+         "id" : "vitaminas-d3k2-ena",
+         "image" : "img/vitaminas-d3k2-ena-google.webp",
+         "name" : "Vitamina D3 + K2 - 60 Cápsulas",
+         "price" : 25000,
+         "stock" : 2
+      },
+      {
          "brand" : "Star Nutrition",
          "cat" : "salud",
          "desc" : "Suplemento dietario a base de vitamina C en cápsulas. Libre de gluten, sin TACC.",
@@ -245,6 +278,17 @@
          "image" : "img/proteina-pulver-soy-google.webp",
          "name" : "Soy Protein 100% Isolate - Chocolate y Avellanas",
          "price" : 46000,
+         "stock" : 1
+      },
+      {
+         "brand" : "Ena Sport",
+         "cat" : "proteinas",
+         "desc" : "Proteína vegetal: blend de proteína de arveja hidrolizada y proteína de arroz, con vitamina B12. 24g de proteína por toma, 25 servicios. Ideal para alimentación vegana o vegetariana. Libre de gluten.",
+         "gallery" : [  ],
+         "id" : "proteina-plant-ena-vainilla",
+         "image" : "img/proteina-plant-ena-vainilla-google.webp",
+         "name" : "Plant Protein 779g - Vanilla Caramel",
+         "price" : 48300,
          "stock" : 1
       },
       {
