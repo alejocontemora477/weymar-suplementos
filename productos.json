@@ -269,6 +269,16 @@
       {
          "brand" : "Ena Sport",
          "cat" : "salud",
+         "desc" : "Multivitamínico completo con 11 vitaminas y 4 minerales (vitaminas C y D, complejo B, hierro, zinc, magnesio y selenio) para las defensas y la energía, con un plus de 100 mg de cafeína para la concentración y el rendimiento. 60 comprimidos.",
+         "gallery" : [  ],
+         "id" : "vitamina-multi-ena",
+         "image" : "img/vitamina-multi-ena-google.webp",
+         "name" : "Multivitamin con Cafeína - 60 Comprimidos",
+         "price" : 23000,
+         "stock" : 1
+      },      {
+         "brand" : "Ena Sport",
+         "cat" : "salud",
          "desc" : "Vitamina D3 (4000 UI) + Vitamina K2 MK-7 (100 mcg) por cápsula, para la salud ósea y el sistema inmune. 60 cápsulas, 1 por día: rinde 2 meses. Libre de gluten.",
          "gallery" : [  ],
          "id" : "vitaminas-d3k2-ena",
