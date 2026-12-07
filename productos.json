@@ -9,7 +9,9 @@
          "id" : "proteina-ena",
          "image" : "img/proteina-ena-google.webp",
          "name" : "Truemade Whey Protein 930g",
-         "price" : 79000,
+         "offer" : true,
+         "price" : 74500,
+         "priceBefore" : 99000,
          "stock" : 4
       },
       {
@@ -22,7 +24,7 @@
          "id" : "proteina-star",
          "image" : "img/proteina-star-google.webp",
          "name" : "Whey Protein 2lb (908g)",
-         "price" : 83000,
+         "price" : 82000,
          "stock" : 4
       },
       {
@@ -34,7 +36,9 @@
          "id" : "proteina-onefit",
          "image" : "img/proteina-onefit-google.webp",
          "name" : "Classic Whey Protein 907g",
-         "price" : 48000,
+         "offer" : true,
+         "price" : 44500,
+         "priceBefore" : 59500,
          "stock" : 13
       },
       {
@@ -62,7 +66,7 @@
          "name" : "Creatina Monohidratada Micronizada 300g",
          "offer" : true,
          "price" : 24500,
-         "priceBefore" : 29000,
+         "priceBefore" : 34000,
          "stock" : 9
       },
       {
@@ -97,7 +101,7 @@
          "image" : "img/shaker-weymar-google.webp",
          "name" : "Shaker Weymar Premium 600ml",
          "offer" : true,
-         "price" : 12000,
+         "price" : 11500,
          "priceBefore" : 16000,
          "stock" : 1,
          "variantLabel" : "Color"
@@ -111,7 +115,9 @@
          "id" : "salsa-mrs-taste",
          "image" : "img/salsa-mrs-taste-chocolate-google.webp",
          "name" : "Salsa Mrs Taste Zero Azúcar 335g",
-         "price" : 15500,
+         "offer" : true,
+         "price" : 12900,
+         "priceBefore" : 18500,
          "stock" : 3
       },
       {
@@ -313,7 +319,7 @@
          "id" : "proteina-creatine-whey-star",
          "image" : "img/proteina-creatine-whey-star-google.webp",
          "name" : "Creatine Whey Protein 910g - Vanilla Ice Cream",
-         "price" : 81000,
+         "price" : 78500,
          "stock" : 0
       },
       {
@@ -466,7 +472,7 @@
          "id" : "creatina-star-pote",
          "image" : "img/creatina-star-pote-google.webp",
          "name" : "Creatina Monohidratada Sin Sabor - Pote 300g",
-         "price" : 31000,
+         "price" : 29000,
          "stock" : 0
       },
       {
@@ -498,7 +504,9 @@
          "id" : "omega3-star",
          "image" : "img/omega3-star-google.webp",
          "name" : "Omega 3 - Cápsulas",
-         "price" : 32000,
+         "offer" : true,
+         "price" : 29500,
+         "priceBefore" : 37000,
          "stock" : 2
       },
       {
