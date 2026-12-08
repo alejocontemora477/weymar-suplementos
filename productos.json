@@ -133,6 +133,17 @@
       },
       {
          "brand" : "One Fit Nutrition",
+         "cat" : "creatina",
+         "desc" : "5g de creatina monohidrato + electrolitos (185mg de sodio, 65mg de potasio y 78mg de magnesio) por servicio. Ayuda a la hidratación, el rendimiento y la recuperación. 280g, 40 servicios. Libre de gluten.",
+         "gallery" : [  ],
+         "id" : "creatina-electrolitos-onefit",
+         "image" : "img/creatina-electrolitos-onefit-google.webp",
+         "name" : "Creatina + Electrolitos 280g - Limón",
+         "price" : 22000,
+         "stock" : 1
+      },
+      {
+         "brand" : "One Fit Nutrition",
          "cat" : "salud",
          "desc" : "300mg de magnesio por porción. Ayuda a la síntesis de proteínas y reduce dolores de cabeza. 60 servicios.",
          "gallery" : [ "img/magnesio-onefit.webp" ],
