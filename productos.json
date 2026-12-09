@@ -58,8 +58,8 @@
       {
          "brand" : "Ena Sport",
          "cat" : "creatina",
-         "desc" : "Creatina monohidrato micronizada de alta pureza, 5g por porción. Libre de gluten. Disponible sin sabor (60 ingestas) y fruit punch (46 ingestas).",
-         "flavors" : [ "Sin sabor", "Fruit Punch" ],
+         "desc" : "Creatina monohidrato micronizada de alta pureza, 5g por porción. Libre de gluten. Disponible sin sabor (60 ingestas), fruit punch y naranja (46 ingestas).",
+         "flavors" : [ "Sin sabor", "Fruit Punch", "Naranja" ],
          "gallery" : [ "img/creatina-ena-fruitpunch-google.webp", "img/creatina-ena.webp" ],
          "id" : "creatina-ena",
          "image" : "img/creatina-ena-google.webp",
