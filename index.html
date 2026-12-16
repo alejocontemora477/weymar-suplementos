@@ -928,6 +928,12 @@
     .hero{padding:56px 0 40px;}
   }
 </style>
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  // Cuenta una "pagina virtual" en Vercel Web Analytics (la tienda es una sola pagina).
+  function registrarVista(path){ try { window.va("pageview", { route: path, path: path }); } catch(e){} }
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 
@@ -1405,6 +1411,7 @@
   function openProduct(id){
     const p = PRODUCTS.find(x => x.id === id);
     if(!p) return;
+    registrarVista(`/producto/${p.id}`);
     const fotos = imagesOf(p);
     document.getElementById("modal-media").innerHTML = fotos.length
       ? `<img src="${fotos[0]}" alt="${p.name}" id="modal-main-img">`
@@ -1574,6 +1581,7 @@
     }
     const key = cartKey(id, elegido);
     cart[key] = (cart[key] || 0) + 1;
+    registrarVista(`/carrito/${prod.id}`);
     renderCart();
     toggleCart(true);
   }
@@ -1715,6 +1723,7 @@
     lines.push(`Total${hasConsultar ? " (parcial, falta cotizar algunos items)" : ""}: ${formatPrice(total)}`);
     if(total >= MONTO_REGALO) lines.push("🎁 Supera los " + formatPrice(MONTO_REGALO) + ": lleva regalo");
     lines.push(`Forma de pago: ${pagoElegido()}`);
+    registrarVista("/pedido-whatsapp");
     const text = encodeURIComponent(lines.join("\n"));
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
   }
