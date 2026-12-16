@@ -520,6 +520,30 @@
     .modal-add{margin-top:24px;}
   }
 
+  /* Cartel de promo al entrar (ver abrirPromo) */
+  .promo-pop{z-index:70; padding:16px;}
+  .promo-pop-panel{
+    position:relative; display:flex; flex-direction:column; align-items:center;
+    max-width:100%; background:var(--bg-alt); border:1px solid var(--celeste);
+    border-radius:14px; overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,0.6), 0 0 40px rgba(52,198,244,0.15);
+    transform:translateY(12px) scale(0.97); transition:transform .25s ease;
+  }
+  .promo-pop.open .promo-pop-panel{transform:none;}
+  .promo-pop-foto{display:block; padding:0; border:none; background:none; cursor:pointer;}
+  /* El alto deja lugar a los botones: el cartel entra entero en cualquier pantalla */
+  .promo-pop-foto img{
+    display:block; width:auto; height:auto;
+    max-width:min(460px, calc(100vw - 34px)); max-height:calc(100vh - 170px);
+    max-height:calc(100dvh - 170px);
+  }
+  .promo-pop-pie{width:100%; padding:14px 16px 8px; text-align:center;}
+  .promo-pop-pie .modal-add{margin-top:0; width:100%;}
+  .promo-pop-cerrar{
+    margin-top:4px; background:none; border:none; color:var(--muted);
+    font-size:0.9rem; cursor:pointer; padding:8px; text-decoration:underline;
+  }
+
   /* Cart drawer */
   .overlay{
     position:fixed; inset:0; background:rgba(2,5,7,0.6);
@@ -1047,6 +1071,19 @@
   </div>
 </div>
 
+<div class="modal promo-pop" id="promo-pop" onclick="if(event.target === this) cerrarPromo()">
+  <div class="promo-pop-panel" role="dialog" aria-modal="true" aria-label="Promo: 2 Creatinas Star 300g a $45.000">
+    <button class="modal-close" onclick="cerrarPromo()" aria-label="Cerrar">&times;</button>
+    <button class="promo-pop-foto" onclick="verPromo()" aria-label="Ver la promo">
+      <img src="img/promo-2x-creatina-star.webp" width="1080" height="1170" alt="Llevá 2 Creatinas Star 300g por $45.000, antes $53.000. Ahorrás $8.000 llevando 2">
+    </button>
+    <div class="promo-pop-pie">
+      <button class="modal-add" onclick="verPromo()">Quiero la promo</button>
+      <button class="promo-pop-cerrar" onclick="cerrarPromo()">Seguir viendo</button>
+    </div>
+  </div>
+</div>
+
 <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
 <div class="drawer" id="drawer">
   <div class="drawer-head">
@@ -1473,9 +1510,30 @@
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
   }
 
+  // Cartel de promo: aparece cuando termina de cargar el catalogo, una vez
+  // por visita (no en cada recarga). Si el combo se saca del catalogo desde
+  // el panel, el cartel deja de salir solo.
+  const PROMO_ID = "combo-creatinas-star";
+  function abrirPromo(){
+    if(!PRODUCTS.some(p => p.id === PROMO_ID)) return;
+    try{ if(sessionStorage.getItem("promoVista") === PROMO_ID) return; sessionStorage.setItem("promoVista", PROMO_ID); }catch(e){}
+    document.getElementById("promo-pop").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function cerrarPromo(){
+    document.getElementById("promo-pop").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  // Abre el combo para elegir los 2 sabores y sumarlo al carrito.
+  function verPromo(){
+    cerrarPromo();
+    openProduct(PROMO_ID);
+  }
+
   document.addEventListener("keydown", e => {
     if(e.key !== "Escape") return;
-    if(document.getElementById("product-modal").classList.contains("open")) closeProduct();
+    if(document.getElementById("promo-pop").classList.contains("open")) cerrarPromo();
+    else if(document.getElementById("product-modal").classList.contains("open")) closeProduct();
     else toggleCart(false);
   });
 
@@ -1964,6 +2022,7 @@
     }
     renderGrid();
     renderCart();
+    abrirPromo();
   }
 
   // Boton de volver arriba: aparece cuando ya bajaste una pantalla

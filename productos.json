@@ -1,6 +1,20 @@
 {
    "productos" : [
       {
+         "brand" : "Star Nutrition",
+         "cat" : "ofertas",
+         "comboOf" : "creatina-star",
+         "comboSize" : 2,
+         "desc" : "Llevate 2 Creatinas Monohidratadas Star doypack de 300g (60 servicios cada una) del sabor que quieras: dos iguales o una de cada uno. Comprándolas juntas ahorrás $8.000.",
+         "id" : "combo-creatinas-star",
+         "image" : "img/combo-creatinas-star-google.webp",
+         "name" : "Promo 2 Creatinas Star 300g",
+         "offer" : true,
+         "price" : 45000,
+         "priceBefore" : 53000,
+         "stock" : 19
+      },
+      {
          "brand" : "Ena Sport",
          "cat" : "proteinas",
          "desc" : "Blend de isolate y concentrado: 25g de proteína y 6g de BCAA por porción. 30 servicios. Elegí tu sabor.",
