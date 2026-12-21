@@ -21,7 +21,7 @@
          "flavors" : [ "Chocolate / Shaker azul", "Chocolate / Shaker negro", "Vainilla / Shaker azul", "Vainilla / Shaker negro", "Frutilla / Shaker azul", "Frutilla / Shaker negro" ],
          "gallery" : [ "img/proteina-onefit-google.webp", "img/shaker-weymar-google.webp" ],
          "id" : "combo-primer-batido",
-         "image" : "img/combo-primer-batido-google.webp",
+         "image" : "img/combo-primer-batido-o-google.webp",
          "name" : "Combo Primer Batido: Proteína One Fit + Shaker Weymar",
          "offer" : true,
          "price" : 49900,
