@@ -15,6 +15,21 @@
          "stock" : 19
       },
       {
+         "brand" : "One Fit + Weymar",
+         "cat" : "ofertas",
+         "desc" : "Todo para arrancar con tus batidos: Classic Whey Protein One Fit 907g (24g de proteína, 4.5g BCAA y 4g de glutamina por porción) + Shaker Weymar Premium 600ml con tapa de pico rebatible. Elegí el sabor de la proteína y el color del shaker.",
+         "flavors" : [ "Chocolate / Shaker azul", "Chocolate / Shaker negro", "Vainilla / Shaker azul", "Vainilla / Shaker negro", "Frutilla / Shaker azul", "Frutilla / Shaker negro" ],
+         "gallery" : [ "img/proteina-onefit-google.webp", "img/shaker-weymar-google.webp" ],
+         "id" : "combo-primer-batido",
+         "image" : "img/combo-primer-batido-google.webp",
+         "name" : "Combo Primer Batido: Proteína One Fit + Shaker Weymar",
+         "offer" : true,
+         "price" : 49900,
+         "priceBefore" : 56000,
+         "stock" : 1,
+         "variantLabel" : "Sabor y color"
+      },
+      {
          "brand" : "Ena Sport",
          "cat" : "proteinas",
          "desc" : "Blend de isolate y concentrado: 25g de proteína y 6g de BCAA por porción. 30 servicios. Elegí tu sabor.",
